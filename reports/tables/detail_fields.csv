@@ -1,0 +1,35 @@
+﻿field,source_class,restoration_use,reason,all_raw,train,val,test
+CTerminus,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,0,0,0,0
+NTerminus,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,0,0,0,0
+antibiofilmActivities,reported_experiment,conditional_candidate,原始数值、单位、终点、对象及条件联合使用；需实际已知并保留删失与区间。,205,141,11,17
+articles,answer_or_identity,exclude_as_features,完整答案、化学编码、可回查答案的标识符或可能含答案的自由文本。,8900,5646,516,516
+cTerminus,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,0,0,0,0
+complexity,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,8911,5657,516,516
+coordinationBonds,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,22,0,0,0
+dbaaspId,answer_or_identity,exclude_as_features,完整答案、化学编码、可回查答案的标识符或可能含答案的自由文本。,8911,5657,516,516
+hemoliticCytotoxicActivities,reported_experiment,conditional_candidate,原始数值、单位、终点、对象及条件联合使用；需实际已知并保留删失与区间。,4293,2672,249,259
+id,answer_or_identity,exclude_as_features,完整答案、化学编码、可回查答案的标识符或可能含答案的自由文本。,8911,5657,516,516
+interchainBonds,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,0,0,0,0
+intrachainBonds,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,2172,0,0,0
+majorName,answer_or_identity,exclude_as_features,完整答案、化学编码、可回查答案的标识符或可能含答案的自由文本。,1,1,0,0
+monomers,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,0,0,0,0
+nTerminus,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,0,0,0,0
+name,answer_or_identity,exclude_as_features,完整答案、化学编码、可回查答案的标识符或可能含答案的自由文本。,8157,5046,454,447
+noteReference,answer_or_identity,exclude_as_features,完整答案、化学编码、可回查答案的标识符或可能含答案的自由文本。,5545,3703,333,301
+opms,computed_structure,exclude,完整化学结构的模型或膜定位链接，不是未知序列的独立测量。,206,72,4,5
+pdbs,structure_link_unverified,review_backbone_only,需核对实验方法，禁用完整侧链身份和可回查序列的 PDB 编号。,282,97,4,8
+physicoChemicalProperties,sequence_calculated,exclude,数据库性质计算器输出；其中 ID 还可能包含完整序列。,7864,4912,457,459
+pubChem,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,0,0,0,0
+sequence,answer_or_identity,exclude_as_features,完整答案、化学编码、可回查答案的标识符或可能含答案的自由文本。,8911,5657,516,516
+sequenceLength,template_observable,use_if_known,本任务模板已知长度；不是独立测量证明。,8911,5657,516,516
+smiles,answer_or_identity,exclude_as_features,完整答案、化学编码、可回查答案的标识符或可能含答案的自由文本。,8905,5657,516,516
+sourceGenes,mixed_metadata_identity,taxonomy_only,只考虑来源分类；基因、位点、登录号及链接可能回查完整答案。,1986,715,75,75
+structureModel,computed_structure,exclude,完整化学结构的模型或膜定位链接，不是未知序列的独立测量。,4262,2988,280,275
+synergies,reported_experiment,conditional_candidate,原始数值、单位、终点、对象及条件联合使用；需实际已知并保留删失与区间。,231,151,18,14
+synthesisType,reported_metadata,coarse_candidate,仅使用低基数类别，不输入条目标识。,8911,5657,516,516
+targetActivities,reported_experiment,conditional_candidate,原始数值、单位、终点、对象及条件联合使用；需实际已知并保留删失与区间。,8744,5510,516,516
+targetGroups,curated_annotation,provenance_review,标签未逐条标明实验验证强度；只在任务输入已知时使用。,8782,5532,516,516
+targetObjects,curated_annotation,provenance_review,标签未逐条标明实验验证强度；只在任务输入已知时使用。,7998,4952,457,467
+uniprots,answer_or_identity,exclude_as_features,完整答案、化学编码、可回查答案的标识符或可能含答案的自由文本。,5589,3524,285,255
+unusualAminoAcids,chemistry_or_structure_annotation,review_or_constant,需核对实验或相似性推断来源；当前 v2 多为恒定或未记录。,0,0,0,0
+url,answer_or_identity,exclude_as_features,完整答案、化学编码、可回查答案的标识符或可能含答案的自由文本。,8911,5657,516,516

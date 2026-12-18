@@ -18,9 +18,9 @@
 python run_pipeline.py data-parse
 python run_pipeline.py data-build --out data/processed/dbaasp_fresh --seed 42
 python run_pipeline.py data-rebuild --out data/processed/rebuilt_v2
-python run_pipeline.py data-check --out reports/data_audit/v2_check
-python run_pipeline.py data-verify --split all --out reports/data_audit/v2_descriptors.json
-python run_pipeline.py data-plot --split train --out reports/figures/v2_train
+python run_pipeline.py data-check --out data/outputs/v2_check
+python run_pipeline.py data-verify --split all --out data/outputs/v2_descriptors.json
+python run_pipeline.py data-plot --split train --out data/outputs/v2_train
 ```
 
 绘图和数值校验支持 --data-dir 和 --split train|val|test|all，默认训练集。绘图从序列计算当前 13 维条件，输出分布图、相关性图、相关性 CSV 和样本清单；常量特征的相关性标为 N/A。图中标签使用英文，字体和导出样式由 amp_generation.plotting 设置。

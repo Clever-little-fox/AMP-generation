@@ -8,7 +8,7 @@ BEST_MODEL_CONFIG = dict(model_type="transformer", condition_size=13, vocab_size
 
 def build_any_model(config):
     if dict(config) != BEST_MODEL_CONFIG:
-        raise ValueError("Primary workflow supports only the selected 13D small Transformer; other models are in research/")
+        raise ValueError("主线要求使用固定的 13 维小型 Transformer 配置")
     values = dict(config)
     values.pop("model_type")
     return TransformerMaskedModel(**values)

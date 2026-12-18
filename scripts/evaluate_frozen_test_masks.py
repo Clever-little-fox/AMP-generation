@@ -46,7 +46,6 @@ def main():
                   protected_residues="".join(sorted(PROTECTED)),beam_width=1024,output_budget=32,
                   swaps="none for 2-4; breadth 8 rounds 3 for 5-8; breadth 32 rounds 5 for 9+",
                   primary="descriptor-ranked static joint beam plus swaps for every strategy",
-                  secondary="disabled in primary-only workflow; retained under research",
                   exact_target_descriptors=True,inputs={str(path):sha256(path) for path in
                     (args.checkpoint,scaler_path,test_path,manifest_path)},
                   script_sha256=sha256(Path(__file__)))

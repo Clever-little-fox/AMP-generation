@@ -1,22 +1,20 @@
-# 可选研究
+# 条件消融与字段审计
 
-本目录保留主线之外的基线、模型对照和活性预测实验。
-
-| 路径 | 内容 |
-|---|---|
-| `modules/` | GRU/CVAE 及基线训练 |
-| `scripts/` | 多架构训练、评分器、消融、MIC/HC50 回归 |
-| `outputs/` | 本地研究权重及结果，Git 忽略 |
-| `run.py` | 研究命令分发 |
+本目录保留两项研究：答案信息对恢复率的贡献，以及原始 detail 中实验条件的来源和覆盖率。
 
 ```powershell
-python research/run.py train-baseline --help
-python research/run.py train-variants --help
-python research/run.py train-scorer --help
-python research/run.py assay-summary
-python research/run.py assay-compare --source research/outputs/assay_predictors_v1 --candidates research/outputs/assay_predictors_v1/scored_candidates.csv --out research/outputs/new_assay_comparison
+# 五组从头训练，与冻结完整条件模型比较
+python research/run.py answer-information --out research/outputs/ablation_run --epochs 40
+# 汇总配对区间，写入该运行目录
+python research/run.py answer-information-summary --out research/outputs/ablation_run
+# 扫描全部原始详情并按 v2 划分统计
+python research/run.py detail-provenance --out research/outputs/detail_audit
 ```
 
-研究代码共用主包的数据、特征和绘图工具。局部特征定义位于 scripts/descriptor_features.py；全局条件调用 amp_generation.descriptors。
+消融训练和测试使用相同条件处理，候选生成预算为概率 beam=1,024。无答案两组只用可见序列与已知长度，其余组按保留的精确条件排序。
 
-历史结果中的 experiments/outputs/sequence_scorer_v1、assay_predictors_v1 和 assay_predictors_v2 现位于 research/outputs/。核验旧输入哈希时使用新位置。部分历史消融所需权重或模板已清理，具体实验口径见开发报告。当前运行验证状态见根 README。
+每个消融运行保存 `results.json`（协议、统计与配对区间）、`predictions.csv`、`summary.csv`、图表及模型训练产物。汇总生成本地 `summary.md`，正式报告单独维护。
+
+字段审计保存三张覆盖/分类 CSV 和一份 `audit.json`，不另导出原始详情副本。报告只收录正式结果表和图，运行记录统一写入 `research/outputs/`。
+
+当前已完成的消融位于 `outputs/answer_information_v1/`，保留上下文基线权重及各组预测；审计位于 `outputs/detail_audit/`。结果见[实验报告](../reports/实验报告.md)，字段判定见[数据说明](../reports/数据说明.md)。
