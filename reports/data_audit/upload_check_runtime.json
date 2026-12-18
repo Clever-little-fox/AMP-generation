@@ -1,0 +1,78 @@
+{
+  "checked_on": "2026-12-17",
+  "python": "C:\\Anaconda\\envs\\AIDD\\python.exe",
+  "environment": {
+    "cuda_device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch": "2.11.0+cu128",
+    "pip_check": "passed",
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.9",
+    "python": "3.14.6"
+  },
+  "unit_tests_passed": 9,
+  "compileall": "passed",
+  "runtime": {
+    "scaler_matches_frozen_checkpoint": true,
+    "new_checkpoint_cuda_inference": true,
+    "condition_dimensions": 13,
+    "cli_checks": [
+      "run_pipeline.py data-fetch",
+      "run_pipeline.py data-audit",
+      "run_pipeline.py data-download",
+      "run_pipeline.py data-parse",
+      "run_pipeline.py data-build",
+      "run_pipeline.py data-rebuild",
+      "run_pipeline.py data-check",
+      "run_pipeline.py data-verify",
+      "run_pipeline.py data-plot",
+      "run_pipeline.py train",
+      "run_pipeline.py retrain",
+      "run_pipeline.py reconstruct",
+      "run_pipeline.py edit",
+      "run_pipeline.py reconstruct-summary",
+      "run_pipeline.py edit-summary",
+      "run_pipeline.py edit-audit",
+      "research/run.py train-variants",
+      "research/run.py train-baseline",
+      "research/run.py train-scorer",
+      "research/run.py ablation",
+      "research/run.py swaps",
+      "research/run.py reconstruct-comparison",
+      "research/run.py assay-labels",
+      "research/run.py assay-compare",
+      "research/run.py assay-summary",
+      "research/run.py assay-sensitivity"
+    ],
+    "additional_plot_checks": [
+      "fixed_backbone_editing",
+      "assay_comparison"
+    ]
+  },
+  "retrain_status": "complete",
+  "retrain_stages": [
+    {
+      "name": "check",
+      "status": "complete"
+    },
+    {
+      "name": "verify",
+      "status": "complete"
+    },
+    {
+      "name": "train",
+      "status": "complete"
+    }
+  ],
+  "retrain_epochs": 1,
+  "frozen_regression": {
+    "compared_templates": 1525,
+    "metric_differences": [],
+    "template_differences": [],
+    "ignored_timing_fields": [
+      "seconds",
+      "mean_seconds"
+    ],
+    "original_weight_sha256": "25bf7c81859085be59f326596d22c8ce4faade1f5a1b6b17ed8feb96b843546f"
+  },
+  "temporary_training_weights_removed": true
+}

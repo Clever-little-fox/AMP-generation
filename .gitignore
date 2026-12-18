@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+~$*.docx
+.idea/
+data/raw/
+data/interim/
+data/processed/
+data/manifests/
+data/outputs/
+experiments/outputs/
+research/outputs/
+*.pt
+*.pth
+*.pkl

@@ -1,0 +1,16 @@
+﻿accepted_prefix,target_class,scope,source_url,source_review_date
+Escherichia coli,Gram_negative_bacterium,species_prefix,https://www.cdc.gov/ecoli/php/technical-info/index.html,2026-10-29
+Pseudomonas aeruginosa,Gram_negative_bacterium,species_prefix,https://www.cdc.gov/gram-negative-bacteria/about/,2026-10-29
+Klebsiella,Gram_negative_bacterium,genus_prefix,https://www.cdc.gov/klebsiella/about/,2026-10-29
+Acinetobacter,Gram_negative_bacterium,genus_prefix,https://www.gov.uk/guidance/acinetobacter-species,2026-10-29
+Salmonella,Gram_negative_bacterium,genus_prefix,https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/water-quality/guidance-waterborne-pathogens-drinking-water.html,2026-10-29
+Enterobacter,Gram_negative_bacterium,genus_prefix,https://www.canada.ca/en/public-health/services/laboratory-biosafety-biosecurity/pathogen-safety-data-sheets-risk-assessment/enterobacter.html,2026-10-29
+Serratia,Gram_negative_bacterium,genus_prefix,https://www.canada.ca/en/public-health/services/laboratory-biosafety-biosecurity/pathogen-safety-data-sheets-risk-assessment/serratia.html,2026-10-29
+Proteus,Gram_negative_bacterium,genus_prefix,https://www.canada.ca/en/public-health/services/laboratory-biosafety-biosecurity/pathogen-safety-data-sheets-risk-assessment/proteus.html,2026-10-29
+Aeromonas,Gram_negative_bacterium,genus_prefix,https://www.canada.ca/en/health-canada/programs/consultation-guidelines-canadian-recreational-water-microbiological-pathogens-biological-hazards/pathogenic-microorganisms.html,2026-10-29
+Vibrio,Gram_negative_bacterium,genus_prefix,https://www.canada.ca/en/health-canada/services/science-research/activity-highlights/microbial-research-activities/vibrio-laboratory.html,2026-10-29
+Shigella,Gram_negative_bacterium,genus_prefix,https://www.canada.ca/en/public-health/services/laboratory-biosafety-biosecurity/pathogen-safety-data-sheets-risk-assessment/shigella.html,2026-10-29
+Stenotrophomonas maltophilia,Gram_negative_bacterium,species_prefix,https://www.gov.uk/guidance/stenotrophomonas-maltophilia,2026-10-29
+Staphylococcus aureus,Gram_positive_bacterium,species_prefix,https://www.canada.ca/en/public-health/services/laboratory-biosafety-biosecurity/pathogen-safety-data-sheets-risk-assessment/staphylococcus-aureus.html,2026-10-29
+Enterococcus,Gram_positive_bacterium,genus_prefix,https://www.canada.ca/en/public-health/services/laboratory-biosafety-biosecurity/pathogen-safety-data-sheets-risk-assessment/enterococcus-faecalis.html,2026-10-29
+Candida albicans,fungus,species_prefix,https://www.canada.ca/en/public-health/services/laboratory-biosafety-biosecurity/pathogen-safety-data-sheets-risk-assessment/candida-albicans-pathogen-safety-data-sheet.html,2026-10-29

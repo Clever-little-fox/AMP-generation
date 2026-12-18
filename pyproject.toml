@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amp-generation"
+version = "0.1.0"
+description = "Conditional peptide reconstruction and fixed-backbone editing"
+requires-python = ">=3.10"
+dependencies = ["torch", "numpy", "matplotlib", "requests"]
+
+[project.optional-dependencies]
+research = ["scikit-learn"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

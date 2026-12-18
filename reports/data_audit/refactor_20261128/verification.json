@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "unique_sequences": 6689,
+  "disjoint_ids": true,
+  "cluster_not_split": true,
+  "train_only_scaler_verified": true,
+  "scaled_values_verified": true,
+  "random_distance_checks": 300,
+  "nearest_neighbor_checked": false
+}
